@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+
+<!-- 맵 정보관련 -->
+<MAP id="0" MapName ="Mansion" MapImageName= "map_Mansion.jpg" BannerName = "Mansion.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="1" MapName ="Prison" MapImageName= "map_Prison.jpg" BannerName = "Prison.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="2" MapName ="Station" MapImageName= "map_Station.jpg" BannerName = "Station.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="3" MapName ="Prison II" MapImageName= "map_Prison II.jpg" BannerName = "Prison2.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="4" MapName ="Battle Arena" MapImageName= "map_Battle Arena.jpg" BannerName = "B.Arena.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="5" MapName ="Town" MapImageName= "map_Town.jpg" BannerName = "Town.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="6" MapName ="Dungeon" MapImageName= "map_Dungeon.jpg" BannerName = "Dungeon.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="7" MapName ="Ruin" MapImageName= "map_Ruin.jpg" BannerName = "Ruin.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="8" MapName ="Island" MapImageName= "map_island.jpg" BannerName = "island.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="9" MapName ="Garden" MapImageName= "map_Garden.jpg" BannerName = "Garden.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="10" MapName ="Castle" MapImageName= "map_Castle.jpg" BannerName = "Castle.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="11" MapName ="Factory" MapImageName= "map_Factory.jpg" BannerName = "Factory.png" ExpRatio ="0.8" MaxPlayers ="8" bOnlyDuelMap = "false"></MAP>
+<MAP id="12" MapName ="Port" MapImageName= "map_Port.jpg" BannerName = "port.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="13" MapName ="Lost Shrine" MapImageName= "map_Lost Shrine.jpg" BannerName = "L.Shrine.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="14" MapName ="Stairway" MapImageName= "map_Stairway.jpg" BannerName = "Stairway.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="15" MapName ="Hall" MapImageName= "map_Hall.jpg" BannerName = "Mansion.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "true"></MAP>
+<MAP id="16" MapName ="Catacomb" MapImageName= "map_Catacomb.jpg" BannerName = "Catacomb.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "true"></MAP>
+<MAP id="17" MapName ="Jail" MapImageName= "map_jail.jpg" BannerName = "banner_Prison.tga" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "true"></MAP>
+<MAP id="18" MapName ="Shower Room" MapImageName= "map_Shower Room.jpg" BannerName = "S.Room.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "true"></MAP>
+<MAP id="19" MapName ="High_Haven" MapImageName= "map_High_Haven.jpg" BannerName = "H.Haven.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="20" MapName ="AirDuel" MapImageName= "map_AirDuel.jpg" BannerName = "AirDuel.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="21" MapName ="Halloween Town" MapImageName= "map_HalloweenTown.jpg" BannerName = "Town.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="22" MapName ="Skillmap" MapImageName= "map_Skillmap.jpg" BannerName = "Skillmap.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="23" MapName ="skillmapv2" MapImageName= "map_skillmapv2.jpg" BannerName = "skillmapv2.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="24" MapName ="skillmapv3" MapImageName= "map_skillmapv3.jpg" BannerName = "skillmapv3.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="25" MapName ="SkillmapV4" MapImageName= "map_SkillmapV4.jpg" BannerName = "skillmapv4.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="26" MapName ="SkillMapV8" MapImageName= "map_SkillMapV8.jpg" BannerName = "banner_SkillMapV8.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="27" MapName ="MasterskillV1" MapImageName= "map_MasterskillV1.jpg" BannerName = "banner_MasterskillV1.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="28" MapName ="MasterSkillerV2" MapImageName= "map_MasterSkillerV2.jpg" BannerName = "banner_MasterSkillerV2.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="29" MapName ="MasterSkillerv3" MapImageName= "map_MasterSkillerv3.jpg" BannerName = "banner_MasterSkillerv3.tga" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="30" MapName ="SkillMapFire" MapImageName= "map_SkillMapFire.jpg" BannerName = "banner_SkillMapFire.tga" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="31" MapName ="de_dust2" MapImageName= "map_de_dust2.jpg" BannerName = "banner_de_dust2.tga" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="32" MapName ="Snow_Dungeon" MapImageName= "map_Snow_Dungeon.jpg" BannerName = "SnowDungeon.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="33" MapName ="Atack-Defense" MapImageName= "map_Atack-Defense.jpg" BannerName = "Atack-Defense.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="34" MapName ="DusteRskillTrailV1" MapImageName= "map_DusteRV1.jpg" BannerName = "DusteRskillTrailV1.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="35" MapName ="DusteRSkillTrail_V2" MapImageName= "map_DusteRV2.jpg" BannerName = "DusteRSkillTrail_V2.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="36" MapName ="DusteRSkillTrail_V3" MapImageName= "map_DusteRV3.jpg" BannerName = "DusteRSkillTrail_V3.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="37" MapName ="DusteRSkillTrail_V4" MapImageName= "map_DusteRV4.jpg" BannerName = "DusteRSkillTrail_V4.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="38" MapName ="DusapposeRace" MapImageName= "map_DusapposeRace.jpg" BannerName = "DusapposeRace.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="39" MapName ="darker" MapImageName= "map_darker.jpg" BannerName = "darker.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="40" MapName ="superflip" MapImageName= "map_superflip.jpg" BannerName = "superflip.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="41" MapName ="Athena" MapImageName= "map_Athena.jpg" BannerName = "Athena.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+<MAP id="42" MapName ="SuperMario3" MapImageName= "map_SuperMario3.jpg" BannerName = "SuperMario3.png" ExpRatio ="1" MaxPlayers ="16" bOnlyDuelMap = "false"></MAP>
+</XML>

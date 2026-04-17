@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+	<XMLHEADER>version="1.0" encoding="UTF-8"</XMLHEADER>
+
+	<SKIN>Default</SKIN>
+
+	<DEFFONT>Comic Sans MS</DEFFONT>
+
+	<IME>true</IME>
+
+	<BAREPORT>
+		<ADDR>www.battlearena.com</ADDR>
+		<DIR>incoming/gunz_global</DIR>
+	</BAREPORT>
+
+	<HOMEPAGE>
+	    <URL>http://www.gunzonline.com</URL>
+	    <TITLE>Gunz</TITLE>
+	</HOMEPAGE>
+	
+	<EMBLEM_URL>http://NO-IP/emblem/upload/</EMBLEM_URL>
+        
+	<TEMBLEM_URL>http://NO-IP/emblem/upload/</TEMBLEM_URL>
+
+
+	<LOCATORLIST>
+		<LOCATOR id="1" IP="NO-IP" />
+		</LOCATORLIST>
+	
+	<TLOCATORLIST>
+		<LOCATOR id="1" IP="NO-IP" />
+		</TLOCATORLIST>
+	
+	</XML>
